@@ -2,7 +2,7 @@
 
 2019-08-30 - WIP Version: 0.5.0-pre.0
 
-  * improved tests directory structure
+  * Improved tests directory structure
   * Updated composer descriptor
   * Initial `phpunit` tests working
   * Configured circleci
