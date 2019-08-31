@@ -6,7 +6,7 @@
   * Updated composer descriptor
   * Initial `phpunit` tests working
   * Configured circleci
-  * Fixed object filter logic to not only look up own class but all parent classes
+  * Fixed object filter logic to not only look up own class but all parent classes as well
 
 2013-04-23 - Release Version: 0.4.0
 
