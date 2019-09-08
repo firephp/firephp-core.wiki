@@ -1,5 +1,12 @@
 # Releases
 
+2019-09-08 - WIP Version: 0.5.0-pre.1
+
+  * Tests for all features
+  * New `lineNumberOffset` option to change default line offset
+  * Better encoder defaults for trace, exception & table
+  * Added `ignoreClassInTraces` & `ignorePathInTraces` methods
+
 2019-08-30 - WIP Version: 0.5.0-pre.0
 
   * Improved tests directory structure
